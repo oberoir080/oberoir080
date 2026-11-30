@@ -5,7 +5,14 @@
 </p>
 
 <p align="center">
-  I hold a B.Tech in Computer Science and AI from IIIT Delhi and am currently pursuing my M.Sc. in Computational Linguistics at the University of Stuttgart. Previously, I worked on the data team at xAI, contributing directly to the improvement of Grok 4.0, 4.1, and Imagine 1.0. I'm currently looking for Werkstudent or internship opportunities in Germany.<br><br>
+ML & Data Science Working Student @ AP Sensing | M.Sc. Computational Linguistics @ University of Stuttgart | B.Tech CS & AI @ IIIT Delhi
+
+Previously @ xAI (now Spacex Super Intelligence), contributing to Grok 4.0, 4.1 & Imagine 1.0.
+
+Interested in Machine Learning, NLP, Deep Learning & Generative AI.
+
+🚀 Open to internship opportunities in Germany.
+
   🌐 <b>Portfolio:</b> <a href="https://rahuloberoi.vercel.app/">https://rahuloberoi.vercel.app/</a><br>
   <i>(Now in German too!)</i><br><br>
   📫 <b>Contact me:</b> oberoir080@gmail.com
